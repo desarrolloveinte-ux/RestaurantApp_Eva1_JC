@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Restaurant</string>
+    <string name="pastel_de_choclo">Pastel de choclo</string>
+    <string name="cant1">Cant:</string>
+    <string name="desc_pastel_de_choclo">Pastel de choclo</string>
+    <string name="desc_cazuela_de_vacuno">Cazuela de vacuno</string>
+    <string name="cazuela">Cazuela</string>
+    <string name="st1_cero">0</string>
+    <string name="cant2">Cant:</string>
+    <string name="st2_cero">0</string>
+    <string name="TotalComida">Comida:</string>
+    <string name="totalComida_cero">0</string>
+    <string name="propina">Propina</string>
+    <string name="propina_cero">0</string>
+    <string name="total_cero">TOTAL:</string>
+    <string name="total">TOTAL:</string>
+    <string name="totalFinal_cero">0</string>
+</resources>
